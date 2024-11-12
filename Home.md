@@ -19,8 +19,8 @@ To fully use your Stem Player, you need two software packages. Here are the step
 
 - **What it is**: An interface between your Stream Deck and the Stem Player.
 - **How to install it**:
-  1. Here is the [link to download the Stream Deck plugin](https://github.com/frontpage-ev/streamdeck-stemplayer-plugin/releases)
-  2. Run the downloaded file and follow the setup and configuration instructions.
+  1. Here is the [link to download the Stream Deck plugin](https://marketplace.elgato.com/product/stem-player-0b9668b9-9499-4482-bfae-563225632f11)
+  2. Follow the setup and configuration instructions.
 
 > Make sure to install both components to use all features of your Stem Player.
 {.is-info}
